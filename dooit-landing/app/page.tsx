@@ -235,6 +235,24 @@ export function LandingPage({ dictionary, locale }: LandingPageProps) {
                 <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/65 sm:text-lg lg:text-xl lg:leading-8">
                   {dictionary.privacy.description}
                 </p>
+                <p className="mx-auto mt-4 max-w-xl text-sm leading-6 text-white/55 sm:text-base">
+                  {dictionary.privacy.codeLine}
+                </p>
+                <a
+                  href="https://github.com/Mati-mlttn/DooIt-Fitness"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-7 inline-flex h-12 items-center gap-2.5 rounded-full bg-white px-5 text-sm font-bold text-[#111] shadow-sm transition-transform duration-200 hover:scale-[1.02] active:scale-[0.99]"
+                >
+                  <Image
+                    src="/github-logo.png"
+                    alt=""
+                    width={20}
+                    height={20}
+                    className="shrink-0 object-contain"
+                  />
+                  {dictionary.privacy.codeCta}
+                </a>
               </div>
             </article>
           </div>
@@ -351,6 +369,14 @@ export function LandingPage({ dictionary, locale }: LandingPageProps) {
                 className="transition-colors hover:text-[#0A0A0A]"
               >
                 {dictionary.footer.privacy}
+              </a>
+              <a
+                href="https://github.com/Mati-mlttn/DooIt-Fitness"
+                target="_blank"
+                rel="noreferrer"
+                className="transition-colors hover:text-[#0A0A0A]"
+              >
+                {dictionary.footer.source}
               </a>
               <a
                 href="mailto:matiusalcaino.dev@gmail.com"
