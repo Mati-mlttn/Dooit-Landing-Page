@@ -82,7 +82,9 @@
   "privacy": {
     "eyebrow": "Privacy by design",
     "title": "Your workouts stay yours.",
-    "description": "No account, no cloud, and no tracking. Your routines and training history stay securely on your device, always under your control."
+    "description": "No account, no cloud, and no tracking. Your routines and training history stay on your device, always under your control.",
+    "codeLine": "The code is public, so you can check how it works and how your data is stored.",
+    "codeCta": "See the code on GitHub"
   },
   "cta": {
     "title": "All set. All that's left is to start.",
@@ -129,6 +131,7 @@
   },
   "footer": {
     "privacy": "Privacy Policy",
+    "source": "Source code",
     "sayHello": "Say hello",
     "builtBy": "Site developed by",
     "follow": "Follow the developer"

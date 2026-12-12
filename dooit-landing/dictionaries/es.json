@@ -82,7 +82,9 @@
   "privacy": {
     "eyebrow": "Privacidad desde el diseño",
     "title": "Tus entrenamientos son solo tuyos.",
-    "description": "Sin cuentas, sin nube y sin seguimiento. Tus rutinas y tu historial permanecen seguros en tu dispositivo y siempre bajo tu control."
+    "description": "Sin cuentas, sin nube y sin seguimiento. Tus rutinas y tu historial permanecen en tu dispositivo y siempre bajo tu control.",
+    "codeLine": "El código es público, así que puedes ver cómo funciona y cómo se guardan tus datos.",
+    "codeCta": "Ver el código en GitHub"
   },
   "cta": {
     "title": "Todo listo. Solo falta empezar.",
@@ -129,6 +131,7 @@
   },
   "footer": {
     "privacy": "Política de privacidad",
+    "source": "Código fuente",
     "sayHello": "Say hello",
     "builtBy": "Sitio desarrollado por",
     "follow": "Sigue al desarrollador"
